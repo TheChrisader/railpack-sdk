@@ -11,9 +11,15 @@
     "dev": "tsc --watch",
     "lint": "tsc --noEmit"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["railpack", "docker", "build", "containers", "sdk"],
+  "author": "chrisader",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TheChrisader/railpack-sdk.git"
+  },
+  "homepage": "https://github.com/TheChrisader/railpack-sdk#readme",
+  "files": ["dist"],
   "description": "TypeScript SDK for Railpack",
   "engines": {
     "node": ">=18.0.0"
